@@ -1,0 +1,7 @@
+let a=25;
+if (a>=18){
+    console.log("eligible for voting");
+}
+else{
+    console.log("not eligible for voting");
+}
